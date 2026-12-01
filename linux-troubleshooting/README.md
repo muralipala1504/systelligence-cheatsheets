@@ -28,6 +28,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep17 | Zero Trust Architecture on RHEL 10 | [zero-trust-rhel10.md](zero-trust-rhel10.md) |
 | Ep18 | The Week Everything Broke | [week-everything-broke.md](week-everything-broke.md) |
 | Ep19 | Memory Leaks and Ghost Processes | [memory-leak-bpftrace.md](memory-leak-bpftrace.md) |
+| Ep20 | The 3 AM Kernel Panic - Kdump Analysis | [kdump-analysis.md](kdump-analysis.md) |
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

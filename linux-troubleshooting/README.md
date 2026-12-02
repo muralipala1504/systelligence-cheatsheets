@@ -29,6 +29,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep18 | The Week Everything Broke | [week-everything-broke.md](week-everything-broke.md) |
 | Ep19 | Memory Leaks and Ghost Processes | [memory-leak-bpftrace.md](memory-leak-bpftrace.md) |
 | Ep20 | The 3 AM Kernel Panic - Kdump Analysis | [kdump-analysis.md](kdump-analysis.md) |
+| Ep21 | The 74-Second Attack - Server Hardening | [harden-server-74-seconds.md](harden-server-74
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

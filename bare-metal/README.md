@@ -24,4 +24,6 @@ Enterprise bare metal server management and AI infrastructure — skills most Li
 | Part 24 | The $30,000 AI Server Build | [ai-server-build-30k.md](ai-server-build-30k.md) |
 | Part 25 | PCIe Gen5 vs Gen4 Bandwidth for LLMs | [pcie-gen5-vs-gen4-llm.md](pcie-gen5-vs-gen4-llm.md) |---
 | Part 26 | Redfish API Inventory Across Multi-Vendor Fleets | [redfish-fleet-inventory.md](redfish-fleet-inventory.md) |
+| Part 27 | Redfish Firmware Automation | [redfish-firmware-automation.md](redfish-firmware-automation.md) |
+
 *Questions? Drop them in the YouTube comments — I read every single one.*

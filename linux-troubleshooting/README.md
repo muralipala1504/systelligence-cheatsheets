@@ -31,6 +31,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep20 | The 3 AM Kernel Panic - Kdump Analysis | [kdump-analysis.md](kdump-analysis.md) |
 | Ep21 | The 74-Second Attack - Server Hardening | [harden-server-74-seconds.md](harden-server-74
 | Ep22 | The 3 AM DNS Failure | [dns-failure-invisible-outage.md](dns-failure-invisible-outage.md) |
+| Ep23 | The Time Drift Trap | [time-drift-trap.md](time-drift-trap.md) |
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

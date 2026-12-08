@@ -22,4 +22,6 @@ Enterprise Linux for production — RHEL 10 and AlmaLinux 10 from an engineer wi
 | Ep10 | OpenSCAP and STIG on RHEL 10 | [openscap-stig-rhel10.md](openscap-stig-rhel10.md) |
 | Ep11 | Post-Quantum Cryptography on RHEL 10 | [rhel10-pqc.md](rhel10-pqc.md) |
 | Ep12 | Replacing Red Hat Satellite | [replacing-satellite.md](replacing-satellite.md) |
+| Ep13 | Build a Local Update Server | [local-update-server.md](local-update-server.md) |
+
 *Questions? Drop them in the YouTube comments — I read every single one.*

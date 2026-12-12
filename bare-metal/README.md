@@ -26,4 +26,5 @@ Enterprise bare metal server management and AI infrastructure — skills most Li
 | Part 26 | Redfish API Inventory Across Multi-Vendor Fleets | [redfish-fleet-inventory.md](redfish-fleet-inventory.md) |
 | Part 27 | Redfish Firmware Automation | [redfish-firmware-automation.md](redfish-firmware-automation.md) |
 | Part 29 | Redfish Virtual Media - Remote OS Install | [redfish-virtual-media.md](redfish-virtual-media.md) |
+| Part 30 | Securing Out-of-Band Management | [redfish-oob-security.md](redfish-oob-security.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

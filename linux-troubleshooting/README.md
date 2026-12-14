@@ -33,6 +33,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep22 | The 3 AM DNS Failure | [dns-failure-invisible-outage.md](dns-failure-invisible-outage.md) |
 | Ep23 | The Time Drift Trap | [time-drift-trap.md](time-drift-trap.md) |
 | Ep25 | The Vanishing Kernel Logs | [vanishing-kernel-logs.md](vanishing-kernel-logs.md) |
+| Ep26 | RHEL Admin Meets Ubuntu 26.04 | rhel-to-ubuntu-translations.md |
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

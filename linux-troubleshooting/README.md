@@ -34,6 +34,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep23 | The Time Drift Trap | [time-drift-trap.md](time-drift-trap.md) |
 | Ep25 | The Vanishing Kernel Logs | [vanishing-kernel-logs.md](vanishing-kernel-logs.md) |
 | Ep26 | RHEL Admin Meets Ubuntu 26.04 | rhel-to-ubuntu-translations.md |
+| Ep27 | The AI Agent Backdoor | [ai-agent-ssh-backdoor.md](ai-agent-ssh-backdoor.md) |
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

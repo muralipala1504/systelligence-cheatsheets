@@ -24,4 +24,5 @@ Enterprise Linux for production — RHEL 10 and AlmaLinux 10 from an engineer wi
 | Ep12 | Replacing Red Hat Satellite | [replacing-satellite.md](replacing-satellite.md) |
 | Ep13 | Build a Local Update Server | [local-update-server.md](local-update-server.md) |
 | Ep14 | D-Bus vs Varlink | [dbus-vs-varlink.md](dbus-vs-varlink.md) |
+| Ep15 | Systemd Security Sandboxing | [systemd-sandboxing.md](systemd-sandboxing.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

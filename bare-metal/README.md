@@ -28,4 +28,6 @@ Enterprise bare metal server management and AI infrastructure — skills most Li
 | Part 29 | Redfish Virtual Media - Remote OS Install | [redfish-virtual-media.md](redfish-virtual-media.md) |
 | Part 30 | Securing Out-of-Band Management | [redfish-oob-security.md](redfish-oob-security.md) |
 | Part 32 | Cloud-init vs Kickstart | [cloud-init-vs-kickstart.md](cloud-init-vs-kickstart.md) |
+| Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
+| Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

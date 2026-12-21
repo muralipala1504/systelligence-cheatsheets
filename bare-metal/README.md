@@ -30,4 +30,5 @@ Enterprise bare metal server management and AI infrastructure — skills most Li
 | Part 32 | Cloud-init vs Kickstart | [cloud-init-vs-kickstart.md](cloud-init-vs-kickstart.md) |
 | Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
 | Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
+| Part 34 | CUDA on WSL2 - The Driver and Toolkit Trap | [cuda-wsl2-driver-toolkit-trap.md](cuda-wsl2-driver-toolkit-trap.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

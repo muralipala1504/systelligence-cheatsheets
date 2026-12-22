@@ -31,4 +31,5 @@ Enterprise bare metal server management and AI infrastructure — skills most Li
 | Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
 | Part 33 | AlmaLinux 10.3 Divergence | [almalinux-10-3-divergence.md](almalinux-10-3-divergence.md) |
 | Part 34 | CUDA on WSL2 - The Driver and Toolkit Trap | [cuda-wsl2-driver-toolkit-trap.md](cuda-wsl2-driver-toolkit-trap.md) |
+| Part 35 | goose on RHEL 10 and AlmaLinux 10 - The AI Backend Gap | [goose-rhel-alma-ai-assistant.md](goose-rhel-alma-ai-assistant.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

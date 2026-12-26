@@ -36,6 +36,7 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep26 | RHEL Admin Meets Ubuntu 26.04 | rhel-to-ubuntu-translations.md |
 | Ep27 | The AI Agent Backdoor | [ai-agent-ssh-backdoor.md](ai-agent-ssh-backdoor.md) |
 | Ep28 | tldr and Command Help | [tldr-command-help.md](tldr-command-help.md) |
+| Ep29 | Kernel OOM vs systemd-oomd - Cgroups v2 Tuning | [systemd-oomd-cgroup2-tuning.md](systemd-oomd-cgroup2-tuning.md) |
 ---
 
 *Questions? Drop them in the YouTube comments — I read every single one.*

@@ -27,4 +27,5 @@ Enterprise Linux for production — RHEL 10 and AlmaLinux 10 from an engineer wi
 | Ep14 | D-Bus vs Varlink | [dbus-vs-varlink.md](dbus-vs-varlink.md) |
 | Ep15 | Systemd Security Sandboxing | [systemd-sandboxing.md](systemd-sandboxing.md) |
 | Ep16 | systemd 258 Upgrade Checks | [systemd-258-upgrade-checks.md](systemd-258-upgrade-checks.md) |
+| Ep17 | Linux Application Whitelisting With fapolicyd | [fapolicyd-across-distros.md](fapolicyd-across-distros.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*

@@ -38,5 +38,5 @@ Real Linux production incidents — diagnosed and fixed the way twenty years of 
 | Ep28 | tldr and Command Help | [tldr-command-help.md](tldr-command-help.md) |
 | Ep29 | Kernel OOM vs systemd-oomd - Cgroups v2 Tuning | [systemd-oomd-cgroup2-tuning.md](systemd-oomd-cgroup2-tuning.md) |
 ---
-
+| Ep30 | Cage the AI Agent - systemd SELinux AppArmor | [cage-ai-agent-systemd-selinux-apparmor.md](cage-ai-agent-systemd-selinux-apparmor.md) |
 *Questions? Drop them in the YouTube comments — I read every single one.*
